@@ -1,0 +1,10 @@
+{
+  "name": "china-weather-overview",
+  "version": "1.0.0",
+  "description": "从公共接口拉取全国各省市天气，生成 Markdown 速览表格",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
